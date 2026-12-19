@@ -1,0 +1,8 @@
+/pqtk
+build/
+*.o
+*.a
+*.so
+*.dylib
+.DS_Store
+._*

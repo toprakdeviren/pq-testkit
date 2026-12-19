@@ -1,0 +1,726 @@
+{
+  "schema_version": 1,
+  "description": "Provenance manifest for pq-testkit test vectors and pinned PQClean reference backend.",
+  "pqclean": {
+    "upstream_repo": "https://github.com/PQClean/PQClean",
+    "upstream_commit": "0586a824fc0d49df0b6b6e9179d8d15d06d0974f",
+    "license": "Public Domain (CC0 1.0) \u2014 unmodified upstream sources",
+    "included_schemes": [
+      "common/{compat.h,fips202.c,fips202.h,randombytes.h}",
+      "crypto_kem/ml-kem-512/clean",
+      "crypto_kem/ml-kem-768/clean",
+      "crypto_kem/ml-kem-1024/clean",
+      "crypto_sign/ml-dsa-44/clean",
+      "crypto_sign/ml-dsa-65/clean",
+      "crypto_sign/ml-dsa-87/clean"
+    ]
+  },
+  "vectors": [
+    {
+      "output": "vectors/fips202/sha3_256.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/SHA3-256-2.0/internalProjection.json",
+      "upstream_sha256": "dba4689436c7e440e61dc517210def3e8e09e50c0e9eff29ea66d89bdd0f2c63",
+      "selected": [
+        {
+          "tgId": 1,
+          "tcId": 221
+        },
+        {
+          "tgId": 1,
+          "tcId": 87
+        },
+        {
+          "tgId": 1,
+          "tcId": 29
+        },
+        {
+          "tgId": 1,
+          "tcId": 126
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips202/sha3_512.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/SHA3-512-2.0/internalProjection.json",
+      "upstream_sha256": "b0521468a178f7fd362d63319aa69b708885d08f0c71cee99ac70729f5bdf64b",
+      "selected": [
+        {
+          "tgId": 1,
+          "tcId": 384
+        },
+        {
+          "tgId": 1,
+          "tcId": 51
+        },
+        {
+          "tgId": 1,
+          "tcId": 2
+        },
+        {
+          "tgId": 1,
+          "tcId": 76
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips202/shake128.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/SHAKE-128-1.0/internalProjection.json",
+      "upstream_sha256": "ec2f9da6b146ae58fde2b73e552d3b29753fdfce7e05fbbb66329a075fa5d103",
+      "selected": [
+        {
+          "tgId": 1,
+          "tcId": 1392
+        },
+        {
+          "tgId": 1,
+          "tcId": 256
+        },
+        {
+          "tgId": 3,
+          "tcId": 1412
+        },
+        {
+          "tgId": 3,
+          "tcId": 1410
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips202/shake256.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/SHAKE-256-1.0/internalProjection.json",
+      "upstream_sha256": "94d0992ed2acbebe45f359cb1ffaceaf881a170339935ba9d2d36c8388005d26",
+      "selected": [
+        {
+          "tgId": 1,
+          "tcId": 1148
+        },
+        {
+          "tgId": 1,
+          "tcId": 256
+        },
+        {
+          "tgId": 3,
+          "tcId": 1235
+        },
+        {
+          "tgId": 3,
+          "tcId": 1155
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips203/mlkem_keygen.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "upstream_sha256": "d7a62a2c3476957f56dd8d24f9004ea6776ccfe995ffe71a65bb9506dc9c7b1b",
+      "selected": [
+        {
+          "tgId": 1,
+          "tcId": 1,
+          "parameterSet": "ML-KEM-512"
+        },
+        {
+          "tgId": 1,
+          "tcId": 2,
+          "parameterSet": "ML-KEM-512"
+        },
+        {
+          "tgId": 2,
+          "tcId": 26,
+          "parameterSet": "ML-KEM-768"
+        },
+        {
+          "tgId": 2,
+          "tcId": 27,
+          "parameterSet": "ML-KEM-768"
+        },
+        {
+          "tgId": 3,
+          "tcId": 51,
+          "parameterSet": "ML-KEM-1024"
+        },
+        {
+          "tgId": 3,
+          "tcId": 52,
+          "parameterSet": "ML-KEM-1024"
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips203/mlkem_encaps.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "upstream_sha256": "a556952ce869bb89c3a3196a701dad89647c193a34c86eafb61a9d710d5b810f",
+      "selected": [
+        {
+          "tgId": 1,
+          "tcId": 1,
+          "parameterSet": "ML-KEM-512"
+        },
+        {
+          "tgId": 1,
+          "tcId": 2,
+          "parameterSet": "ML-KEM-512"
+        },
+        {
+          "tgId": 2,
+          "tcId": 26,
+          "parameterSet": "ML-KEM-768"
+        },
+        {
+          "tgId": 2,
+          "tcId": 27,
+          "parameterSet": "ML-KEM-768"
+        },
+        {
+          "tgId": 3,
+          "tcId": 51,
+          "parameterSet": "ML-KEM-1024"
+        },
+        {
+          "tgId": 3,
+          "tcId": 52,
+          "parameterSet": "ML-KEM-1024"
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips203/mlkem_decaps.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "upstream_sha256": "a556952ce869bb89c3a3196a701dad89647c193a34c86eafb61a9d710d5b810f",
+      "selected": [
+        {
+          "tgId": 4,
+          "tcId": 79,
+          "parameterSet": "ML-KEM-512",
+          "kind": "valid"
+        },
+        {
+          "tgId": 4,
+          "tcId": 76,
+          "parameterSet": "ML-KEM-512",
+          "kind": "implicit_reject"
+        },
+        {
+          "tgId": 5,
+          "tcId": 86,
+          "parameterSet": "ML-KEM-768",
+          "kind": "valid"
+        },
+        {
+          "tgId": 5,
+          "tcId": 88,
+          "parameterSet": "ML-KEM-768",
+          "kind": "implicit_reject"
+        },
+        {
+          "tgId": 6,
+          "tcId": 97,
+          "parameterSet": "ML-KEM-1024",
+          "kind": "valid"
+        },
+        {
+          "tgId": 6,
+          "tcId": 96,
+          "parameterSet": "ML-KEM-1024",
+          "kind": "implicit_reject"
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips203/mlkem_keycheck.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "upstream_sha256": "a556952ce869bb89c3a3196a701dad89647c193a34c86eafb61a9d710d5b810f",
+      "selected": [
+        {
+          "tgId": 7,
+          "tcId": 108,
+          "parameterSet": "ML-KEM-512",
+          "function": "decapsulationKeyCheck",
+          "testPassed": true
+        },
+        {
+          "tgId": 7,
+          "tcId": 106,
+          "parameterSet": "ML-KEM-512",
+          "function": "decapsulationKeyCheck",
+          "testPassed": false
+        },
+        {
+          "tgId": 8,
+          "tcId": 116,
+          "parameterSet": "ML-KEM-512",
+          "function": "encapsulationKeyCheck",
+          "testPassed": true
+        },
+        {
+          "tgId": 8,
+          "tcId": 117,
+          "parameterSet": "ML-KEM-512",
+          "function": "encapsulationKeyCheck",
+          "testPassed": false
+        },
+        {
+          "tgId": 9,
+          "tcId": 126,
+          "parameterSet": "ML-KEM-768",
+          "function": "decapsulationKeyCheck",
+          "testPassed": true
+        },
+        {
+          "tgId": 9,
+          "tcId": 128,
+          "parameterSet": "ML-KEM-768",
+          "function": "decapsulationKeyCheck",
+          "testPassed": false
+        },
+        {
+          "tgId": 10,
+          "tcId": 136,
+          "parameterSet": "ML-KEM-768",
+          "function": "encapsulationKeyCheck",
+          "testPassed": true
+        },
+        {
+          "tgId": 10,
+          "tcId": 137,
+          "parameterSet": "ML-KEM-768",
+          "function": "encapsulationKeyCheck",
+          "testPassed": false
+        },
+        {
+          "tgId": 11,
+          "tcId": 148,
+          "parameterSet": "ML-KEM-1024",
+          "function": "decapsulationKeyCheck",
+          "testPassed": true
+        },
+        {
+          "tgId": 11,
+          "tcId": 146,
+          "parameterSet": "ML-KEM-1024",
+          "function": "decapsulationKeyCheck",
+          "testPassed": false
+        },
+        {
+          "tgId": 12,
+          "tcId": 156,
+          "parameterSet": "ML-KEM-1024",
+          "function": "encapsulationKeyCheck",
+          "testPassed": true
+        },
+        {
+          "tgId": 12,
+          "tcId": 159,
+          "parameterSet": "ML-KEM-1024",
+          "function": "encapsulationKeyCheck",
+          "testPassed": false
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips203/mlkem_keycheck.vec",
+      "upstream_repo": "https://github.com/C2SP/wycheproof",
+      "upstream_commit": "d17cc89fa5c8f4f4d378b5385ebf75da5d0926c9",
+      "upstream_path": "testvectors_v1/mlkem_512_encaps_test.json",
+      "upstream_sha256": "85a69664f2e8243f5085f01fb22f9635b100b16a8935cf2b2ac94c127511a20c",
+      "selected": [
+        {
+          "groupIndex": 0,
+          "tcId": 2,
+          "flags": [
+            "ModulusOverflow"
+          ]
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips203/mlkem_keycheck.vec",
+      "upstream_repo": "https://github.com/C2SP/wycheproof",
+      "upstream_commit": "d17cc89fa5c8f4f4d378b5385ebf75da5d0926c9",
+      "upstream_path": "testvectors_v1/mlkem_768_encaps_test.json",
+      "upstream_sha256": "9d4381f94c40853bba430245b94968b7390d9175aacd9f1ae4e250a71c78b713",
+      "selected": [
+        {
+          "groupIndex": 0,
+          "tcId": 2,
+          "flags": [
+            "ModulusOverflow"
+          ]
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips203/mlkem_keycheck.vec",
+      "upstream_repo": "https://github.com/C2SP/wycheproof",
+      "upstream_commit": "d17cc89fa5c8f4f4d378b5385ebf75da5d0926c9",
+      "upstream_path": "testvectors_v1/mlkem_1024_encaps_test.json",
+      "upstream_sha256": "da41e8daf57e40a6b334a722e3f56067817352f5583fdb2434da1a2cd611358e",
+      "selected": [
+        {
+          "groupIndex": 0,
+          "tcId": 2,
+          "flags": [
+            "ModulusOverflow"
+          ]
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips204/mldsa_keygen.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/ML-DSA-keyGen-FIPS204/internalProjection.json",
+      "upstream_sha256": "e67ee6540d40e11506c3c4e3b1f79fc1cefcd49820db99fc61f87cc8ba463baf",
+      "selected": [
+        {
+          "tgId": 1,
+          "tcId": 1,
+          "parameterSet": "ML-DSA-44"
+        },
+        {
+          "tgId": 1,
+          "tcId": 2,
+          "parameterSet": "ML-DSA-44"
+        },
+        {
+          "tgId": 2,
+          "tcId": 26,
+          "parameterSet": "ML-DSA-65"
+        },
+        {
+          "tgId": 2,
+          "tcId": 27,
+          "parameterSet": "ML-DSA-65"
+        },
+        {
+          "tgId": 3,
+          "tcId": 51,
+          "parameterSet": "ML-DSA-87"
+        },
+        {
+          "tgId": 3,
+          "tcId": 52,
+          "parameterSet": "ML-DSA-87"
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips204/mldsa_siggen_ext.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/ML-DSA-sigGen-FIPS204/internalProjection.json",
+      "upstream_sha256": "72dcaf5f69853ca267ccd16af9cb40949786aca0fcfbf05d1ebeba132b93af22",
+      "selected": [
+        {
+          "tgId": 1,
+          "tcId": 1,
+          "parameterSet": "ML-DSA-44",
+          "deterministic": true
+        },
+        {
+          "tgId": 3,
+          "tcId": 31,
+          "parameterSet": "ML-DSA-65",
+          "deterministic": true
+        },
+        {
+          "tgId": 5,
+          "tcId": 61,
+          "parameterSet": "ML-DSA-87",
+          "deterministic": true
+        },
+        {
+          "tgId": 13,
+          "tcId": 181,
+          "parameterSet": "ML-DSA-44",
+          "deterministic": false
+        },
+        {
+          "tgId": 15,
+          "tcId": 211,
+          "parameterSet": "ML-DSA-65",
+          "deterministic": false
+        },
+        {
+          "tgId": 17,
+          "tcId": 241,
+          "parameterSet": "ML-DSA-87",
+          "deterministic": false
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips204/mldsa_siggen_int.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/ML-DSA-sigGen-FIPS204/internalProjection.json",
+      "upstream_sha256": "72dcaf5f69853ca267ccd16af9cb40949786aca0fcfbf05d1ebeba132b93af22",
+      "selected": [
+        {
+          "tgId": 8,
+          "tcId": 106,
+          "parameterSet": "ML-DSA-44",
+          "interface": "internal"
+        },
+        {
+          "tgId": 10,
+          "tcId": 136,
+          "parameterSet": "ML-DSA-65",
+          "interface": "internal"
+        },
+        {
+          "tgId": 12,
+          "tcId": 166,
+          "parameterSet": "ML-DSA-87",
+          "interface": "internal"
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips204/mldsa_verify_ext.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/ML-DSA-sigVer-FIPS204/internalProjection.json",
+      "upstream_sha256": "47cdd6314c7f746d02421ffcba89d4dbc7bb875ac49e07a029fdfc26fba55437",
+      "selected": [
+        {
+          "tgId": 1,
+          "tcId": 3,
+          "parameterSet": "ML-DSA-44",
+          "testPassed": true
+        },
+        {
+          "tgId": 1,
+          "tcId": 1,
+          "parameterSet": "ML-DSA-44",
+          "testPassed": false
+        },
+        {
+          "tgId": 1,
+          "tcId": 2,
+          "parameterSet": "ML-DSA-44",
+          "testPassed": false
+        },
+        {
+          "tgId": 3,
+          "tcId": 33,
+          "parameterSet": "ML-DSA-65",
+          "testPassed": true
+        },
+        {
+          "tgId": 3,
+          "tcId": 31,
+          "parameterSet": "ML-DSA-65",
+          "testPassed": false
+        },
+        {
+          "tgId": 3,
+          "tcId": 32,
+          "parameterSet": "ML-DSA-65",
+          "testPassed": false
+        },
+        {
+          "tgId": 5,
+          "tcId": 63,
+          "parameterSet": "ML-DSA-87",
+          "testPassed": true
+        },
+        {
+          "tgId": 5,
+          "tcId": 61,
+          "parameterSet": "ML-DSA-87",
+          "testPassed": false
+        },
+        {
+          "tgId": 5,
+          "tcId": 62,
+          "parameterSet": "ML-DSA-87",
+          "testPassed": false
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips204/mldsa_verify_ext.vec",
+      "upstream_repo": "https://github.com/C2SP/wycheproof",
+      "upstream_commit": "d17cc89fa5c8f4f4d378b5385ebf75da5d0926c9",
+      "upstream_path": "testvectors_v1/mldsa_44_verify_test.json",
+      "upstream_sha256": "f70759c95146ff3057ae9708438f6e8d25ba822e3af11d2e87bb20d9a9c39d0e",
+      "selected": [
+        {
+          "groupIndex": 0,
+          "tcId": 3,
+          "result": "valid",
+          "flags": [
+            "ValidSignature"
+          ]
+        },
+        {
+          "groupIndex": 0,
+          "tcId": 5,
+          "result": "invalid",
+          "flags": [
+            "InvalidContext"
+          ]
+        },
+        {
+          "groupIndex": 0,
+          "tcId": 6,
+          "result": "invalid",
+          "flags": [
+            "IncorrectSignatureLength"
+          ]
+        },
+        {
+          "groupIndex": 0,
+          "tcId": 8,
+          "result": "invalid",
+          "flags": [
+            "ModifiedSignature"
+          ]
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips204/mldsa_verify_ext.vec",
+      "upstream_repo": "https://github.com/C2SP/wycheproof",
+      "upstream_commit": "d17cc89fa5c8f4f4d378b5385ebf75da5d0926c9",
+      "upstream_path": "testvectors_v1/mldsa_65_verify_test.json",
+      "upstream_sha256": "1ca235f61928421a173a171780beb00264ae9155dc33c52a11e1766cc7979034",
+      "selected": [
+        {
+          "groupIndex": 0,
+          "tcId": 3,
+          "result": "valid",
+          "flags": [
+            "ValidSignature"
+          ]
+        },
+        {
+          "groupIndex": 0,
+          "tcId": 5,
+          "result": "invalid",
+          "flags": [
+            "InvalidContext"
+          ]
+        },
+        {
+          "groupIndex": 0,
+          "tcId": 6,
+          "result": "invalid",
+          "flags": [
+            "IncorrectSignatureLength"
+          ]
+        },
+        {
+          "groupIndex": 0,
+          "tcId": 8,
+          "result": "invalid",
+          "flags": [
+            "ModifiedSignature"
+          ]
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips204/mldsa_verify_ext.vec",
+      "upstream_repo": "https://github.com/C2SP/wycheproof",
+      "upstream_commit": "d17cc89fa5c8f4f4d378b5385ebf75da5d0926c9",
+      "upstream_path": "testvectors_v1/mldsa_87_verify_test.json",
+      "upstream_sha256": "54adffe10f6dad7941ffd97f77ad4e5c85cb3a54d44cf5ce1c95cb1757b9ba14",
+      "selected": [
+        {
+          "groupIndex": 0,
+          "tcId": 3,
+          "result": "valid",
+          "flags": [
+            "ValidSignature"
+          ]
+        },
+        {
+          "groupIndex": 0,
+          "tcId": 5,
+          "result": "invalid",
+          "flags": [
+            "InvalidContext"
+          ]
+        },
+        {
+          "groupIndex": 0,
+          "tcId": 6,
+          "result": "invalid",
+          "flags": [
+            "IncorrectSignatureLength"
+          ]
+        },
+        {
+          "groupIndex": 0,
+          "tcId": 8,
+          "result": "invalid",
+          "flags": [
+            "ModifiedSignature"
+          ]
+        }
+      ]
+    },
+    {
+      "output": "vectors/fips204/mldsa_verify_int.vec",
+      "upstream_repo": "https://github.com/usnistgov/ACVP-Server",
+      "upstream_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+      "upstream_path": "gen-val/json-files/ML-DSA-sigVer-FIPS204/internalProjection.json",
+      "upstream_sha256": "47cdd6314c7f746d02421ffcba89d4dbc7bb875ac49e07a029fdfc26fba55437",
+      "selected": [
+        {
+          "tgId": 8,
+          "tcId": 112,
+          "parameterSet": "ML-DSA-44",
+          "testPassed": true
+        },
+        {
+          "tgId": 8,
+          "tcId": 106,
+          "parameterSet": "ML-DSA-44",
+          "testPassed": false
+        },
+        {
+          "tgId": 10,
+          "tcId": 143,
+          "parameterSet": "ML-DSA-65",
+          "testPassed": true
+        },
+        {
+          "tgId": 10,
+          "tcId": 136,
+          "parameterSet": "ML-DSA-65",
+          "testPassed": false
+        },
+        {
+          "tgId": 12,
+          "tcId": 168,
+          "parameterSet": "ML-DSA-87",
+          "testPassed": true
+        },
+        {
+          "tgId": 12,
+          "tcId": 166,
+          "parameterSet": "ML-DSA-87",
+          "testPassed": false
+        }
+      ]
+    }
+  ]
+}
